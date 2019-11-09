@@ -1,4 +1,4 @@
-Naming conventions for writing maintainable code.
+A compiled list of useful resources
 
 ### Tutorials
 [Code a Drivable Robot](https://www.youtube.com/playlist?list=PLaBi2Jpy17pGgxEQl_wJs1ggXJtKQbxPD)
