@@ -19,7 +19,3 @@ Naming conventions for writing maintainable code.
 * Describe what each block of code does above it if necessary
 * Comment out old code when testing. If the new code works delete the old code. 
 * Leave a warning if something goes seriously wrong when testing.
-
-### Github
-* The master branch is a boiler plate with only basic robot code, each competition will have its own fork
-* Branches must be named the competition + the year (ex. FRC2019, Winnovation2020)
