@@ -16,5 +16,8 @@ Naming conventions for writing maintainable code.
 
 ### Comments
 * Must have a title, description of the file, and hardware being used at the top
-* Describe what each block of code does inline
+* Describe what each block of code does above it if necessary
+* Comment out old code when testing. If the new code works delete the old code. 
+* Leave a warning if something goes seriously wrong when testing.
 
+### 
