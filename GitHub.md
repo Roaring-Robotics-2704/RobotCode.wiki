@@ -2,3 +2,4 @@
 * Fork the code and submit a pull request when finished to make any changes.
 * Branches must be named the competition + the year (ex. FRC2019, Winnovation2020)
 * Pull requests should describe the changes made (ex. Change to tank drive, Add lift code). Elaborate in the description if necessary.
+* Make sure your code works before you submit a pull request.
