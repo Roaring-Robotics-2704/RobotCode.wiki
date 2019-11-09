@@ -12,7 +12,7 @@ Naming conventions for writing maintainable code.
 
 ### Commands
 * First letter must be uppercase
-* Name must describe an action (ex. LiftUp, ShootBall)
+* Name must describe a verb/action (ex. LiftUp, ShootBall)
 
-### Functions
+### Comments
 * 
