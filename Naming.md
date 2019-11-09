@@ -19,3 +19,9 @@ Naming conventions for writing maintainable code.
 * Describe what each block of code does above it if necessary
 * Comment out old code when testing. If the new code works delete the old code. 
 * Leave a warning if something goes seriously wrong when testing.
+
+### Functions
+* Use Camel Case
+* No single letters
+* Name must describe a verb/action
+* First letter must be lowercase
