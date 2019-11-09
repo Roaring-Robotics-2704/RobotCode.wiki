@@ -12,4 +12,7 @@ Naming conventions for writing maintainable code.
 
 ### Commands
 * First letter must be uppercase
-* Name must describe what the robot is doing
+* Name must describe the robots actions (ex. LiftUp, ShootBall)
+
+### Functions
+* 
