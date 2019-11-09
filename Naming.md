@@ -6,5 +6,10 @@ Naming conventions for writing maintainable code.
 * Use self documenting code (Variable names should be descriptive)
 * First letter must be lowercase
 
-### Subsytems
-* 
+### Subsystems
+* Name must describe the hardware that its controlling
+* First letter must be uppercase
+
+### Commands
+* First letter must be uppercase
+* Name must describe what the robot is doing
